@@ -1,10 +1,22 @@
-<p align="center"><b>中文</b> | <a href="README_EN.md">English</a></p>
+<div align="center">
 
-# 新电脑配置助手 / AI Setup Hub
+# 新电脑配置助手 · AI Setup Hub
 
-面向新电脑的开源安装入口：网络不通时可先用离线包安装 Clash Verge Rev；网络已经正常时，可跳过 Clash，直接安装 CC Switch、Codex 和 OpenClaw。所有下载均无需登录。
+面向新 Mac 与 Windows 电脑的一站式开源开发与网络环境初始化入口，所有下载无需登录。
 
-**English:** A setup page for a new Mac or Windows PC. It links the installation steps for Clash Verge Rev, CC Switch, Codex, and OpenClaw, with offline packages for the first step.
+**中文** | [English](README_EN.md)
+
+<p><a href="https://github.com/91vrvd/ai-setup-hub/releases/latest"><b>前往最新 Release（v0.1.0）</b></a></p>
+
+</div>
+
+---
+
+## 功能一览
+
+本工具为刚到手的新电脑提供零登录开源初始化方案，聚集了：**断网环境下离线包一键安装 Clash Verge Rev（支持订阅链接与 YAML）**、**联网后可跳过代理直接安装 CC Switch、官方 Codex（不改认证与模型配置）与 OpenClaw（单 Agent + DeepSeek + Gateway 开机自启）**、**覆盖 macOS 12+（Apple Silicon / Intel）与 Windows 10/11（x64 / ARM64）**、**官方安装包强制 SHA-256 校验**、**改动前自动备份已有配置与失败留存脱敏日志**，且 **API Key 与代理配置仅在本机处理**。
+
+**v0.1.0 包含**：macOS 与 Windows 离线安装入口、Clash Verge Rev 离线包构建脚本、CC Switch / Codex / OpenClaw 引导流程与 SHA-256 安全校验。
 
 ## 支持范围
 
