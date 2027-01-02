@@ -14,7 +14,7 @@ Open-source setup guide for a new Mac or Windows PC covering Clash Verge Rev, CC
 
 ## Features at a Glance
 
-A login-free open-source bootstrap portal for new computers bringing together: **offline Clash Verge Rev installation packages for restricted networks** (supporting subscription URLs & YAML), **direct setup paths for CC Switch, official Codex (leaving auth & model settings untouched), and OpenClaw (single-agent + DeepSeek + auto-start Gateway)**, **support for macOS 12+ (Apple Silicon / Intel) & Windows 10/11 (x64 / ARM64)**, **mandatory SHA-256 verification on official installers**, **automatic pre-change config backups & redacted failure logs**, and **strictly local handling of API keys and proxy configs**.
+A login-free open-source setup tool for new computers. It provides offline Clash Verge Rev packages for restricted networks (supporting subscription URLs and YAML), plus direct setup for CC Switch, official Codex (leaving auth and model settings untouched), and OpenClaw (single-agent + DeepSeek + auto-start Gateway). Supports macOS 12+ (Apple Silicon / Intel) and Windows 10/11 (x64 / ARM64). Official installers undergo mandatory SHA-256 checks, existing configs are backed up before changes, failure logs are redacted, and API keys and proxy configs are handled strictly locally.
 
 **Included in v0.1.0**: macOS & Windows setup portal, offline Clash Verge Rev package builder, guided setup for CC Switch / Codex / OpenClaw, and SHA-256 verification.
 
